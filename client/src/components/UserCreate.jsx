@@ -1,9 +1,9 @@
 import React from 'react'
 import { Create, SimpleForm, TextInput } from 'react-admin'
 
-const UserCreate = (props) => {
+const UserCreate = () => {
   return (
-    <Create title='Créer un utilisateur' {...props}>
+    <Create title='Créer un utilisateur'>
       <SimpleForm>
         <TextInput source='id' />
         <TextInput source='Nom'/>

@@ -7,16 +7,16 @@ import {
   DeleteButton,
 } from 'react-admin'
 
-const PostList = (props) => {
+const PostList = () => {
   return (
-    <List {...props}>
+    <List>
       <Datagrid>
         <TextField source='id' />
         <TextField source='Numéro du client' />
         <TextField source='Contenu' />
         <TextField source='Localisation'/>
         <DateField source='Date'/>
-        <DeleteButton basePath='/posts' />
+        <DeleteButton />
       </Datagrid>
     </List>
   )

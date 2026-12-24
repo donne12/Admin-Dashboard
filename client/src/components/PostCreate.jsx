@@ -1,9 +1,9 @@
 import React from 'react'
 import { Create, SimpleForm, TextInput, DateInput } from 'react-admin'
 
-const PostCreate = (props) => {
+const PostCreate = () => {
   return (
-    <Create title='Ajouter une commande' {...props}>
+    <Create title='Ajouter une commande'>
       <SimpleForm>
         <TextInput source="id" />
         <TextInput multiline source='Numéro du client' />

@@ -1,11 +1,11 @@
 import React from 'react'
 import { Edit, SimpleForm, TextInput } from 'react-admin'
 
-const UserEdit = (props) => {
+const UserEdit = () => {
   return (
-    <Edit title='Editer un utilisateur' {...props}>
+    <Edit title='Editer un utilisateur'>
       <SimpleForm>
-        <TextInput disabled source='id' />
+        <TextInput readOnly source='id' />
         <TextInput source='name' />
         <TextInput source='email' />
       </SimpleForm>
